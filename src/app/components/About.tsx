@@ -1,11 +1,9 @@
-import { motion } from "motion/react";
-import { useInView } from "motion/react";
+import { motion, useInView } from "motion/react";
 import { useRef } from "react";
 
 export function About() {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.3 });
-
   return (
     <section id="about" className="py-20 px-6" ref={ref}>
       <div className="max-w-4xl mx-auto">
@@ -25,7 +23,7 @@ export function About() {
               transition={{ delay: 0.2, duration: 0.6 }}
             >
               I am a motivated software engineering student pursuing a B.Tech in Artificial Intelligence at
-              Anurag University, Hyderabad. I work across programming, Python, HTML, CSS, Java, Data Structures,
+              Anurag University, Hyderabad. I work across Java, Python, C, JavaScript, HTML, CSS, Data Structures,
               and Algorithms, with a strong interest in building real-world AI and cloud-based solutions.
             </motion.p>
 
@@ -34,9 +32,9 @@ export function About() {
               animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -20 }}
               transition={{ delay: 0.4, duration: 0.6 }}
             >
-              My project experience includes thermal source intelligence, AI-assisted health screening,
-              waste classification, and a full-stack expense tracker. I enjoy translating technical concepts
-              into practical applications and actively seeking opportunities that involve product-based companies.
+              My technical foundation also includes React.js, Node.js, Express.js, Spring Boot, MongoDB,
+              and MySQL. My project experience includes thermal source intelligence, AI-assisted health screening,
+              waste classification, and a full-stack expense tracker.
             </motion.p>
 
             <motion.p

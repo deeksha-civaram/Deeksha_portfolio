@@ -5,32 +5,26 @@ import profileImage from "../../imports/1000418531.jpg";
 
 export function Hero() {
   const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    element?.scrollIntoView({ behavior: "smooth" });
+    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
     <section className="min-h-screen flex flex-col items-center justify-center px-6 py-20 relative">
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8 }}
-        className="text-center max-w-4xl mx-auto"
-      >
-        <motion.div
-          initial={{ scale: 0.9, opacity: 0 }}
-          animate={{ scale: 1, opacity: 1 }}
-          transition={{ delay: 0.2, duration: 0.5 }}
-          className="mb-6"
-        >
+      <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="text-center max-w-4xl mx-auto">
+        <motion.div initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ delay: 0.2, duration: 0.5 }} className="mb-6">
           <div className="w-40 h-40 mx-auto mb-6 rounded-full overflow-hidden border-4 border-primary/30 shadow-xl shadow-primary/20">
-            <img
-              src={profileImage}
-              alt="C.V.Deeksha"
-              className="w-full h-full object-cover"
-            />
+            <img src={profileImage} alt="C.V.Deeksha" className="w-full h-full object-cover" />
           </div>
         </motion.div>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.3, duration: 0.6 }}
+          className="text-sm tracking-[0.25em] uppercase text-primary mb-4"
+        >
+          Artificial Intelligence Undergraduate · Anurag University
+        </motion.p>
 
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
@@ -47,7 +41,7 @@ export function Hero() {
           transition={{ delay: 0.6, duration: 0.6 }}
           className="text-xl md:text-2xl text-muted-foreground mb-4"
         >
-          Software Engineering Student | Artificial Intelligence
+          Software Engineering Student | AI & Full-Stack Developer
         </motion.p>
 
         <motion.p
@@ -56,7 +50,7 @@ export function Hero() {
           transition={{ delay: 0.8, duration: 0.6 }}
           className="text-lg md:text-xl text-primary mb-8"
         >
-          Building real-world AI and cloud-based solutions
+          Building practical AI-powered and cloud-based solutions.
         </motion.p>
 
         <motion.div
@@ -84,44 +78,13 @@ export function Hero() {
             </a>
           </Button>
         </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.2, duration: 0.6 }}
-          className="flex gap-4 justify-center"
-        >
-          <a
-            href="https://www.linkedin.com/in/deeksha-civaram-327301318"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-3 rounded-full border border-border hover:border-primary hover:bg-primary/10 transition-all"
-          >
-            <Linkedin className="h-6 w-6 text-primary" />
-          </a>
-          <a
-            href="https://github.com/deeksha-civaram"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-3 rounded-full border border-border hover:border-primary hover:bg-primary/10 transition-all"
-          >
-            <Github className="h-6 w-6 text-primary" />
-          </a>
+        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.2, duration: 0.6 }} className="flex gap-4 justify-center">
+          <a href="https://www.linkedin.com/in/deeksha-civaram-327301318" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="p-3 rounded-full border border-border hover:border-primary hover:bg-primary/10 transition-all"><Linkedin className="h-6 w-6 text-primary" /></a>
+          <a href="https://github.com/deeksha-civaram" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="p-3 rounded-full border border-border hover:border-primary hover:bg-primary/10 transition-all"><Github className="h-6 w-6 text-primary" /></a>
         </motion.div>
       </motion.div>
-
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.4, duration: 0.6 }}
-        className="absolute bottom-10"
-      >
-        <motion.div
-          animate={{ y: [0, 10, 0] }}
-          transition={{ repeat: Infinity, duration: 2 }}
-        >
-          <ChevronDown className="h-8 w-8 text-primary" />
-        </motion.div>
+      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.4, duration: 0.6 }} className="absolute bottom-10">
+        <motion.div animate={{ y: [0, 10, 0] }} transition={{ repeat: Infinity, duration: 2 }}><ChevronDown className="h-8 w-8 text-primary" /></motion.div>
       </motion.div>
     </section>
   );
