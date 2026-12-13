@@ -2,7 +2,6 @@ import { motion } from "motion/react";
 import { Button } from "./ui/button";
 import { Github, Linkedin, Download, ChevronDown } from "lucide-react";
 import profileImage from "../../imports/1000418531.jpg";
-import resumePDF from "../../imports/DOC-20260507-WA0032..pdf";
 
 export function Hero() {
   const scrollToSection = (id: string) => {
@@ -27,7 +26,7 @@ export function Hero() {
           <div className="w-40 h-40 mx-auto mb-6 rounded-full overflow-hidden border-4 border-primary/30 shadow-xl shadow-primary/20">
             <img
               src={profileImage}
-              alt="Civaram VijayKumar Deeksha"
+              alt="C.V.Deeksha"
               className="w-full h-full object-cover"
             />
           </div>
@@ -39,7 +38,7 @@ export function Hero() {
           transition={{ delay: 0.4, duration: 0.6 }}
           className="text-4xl md:text-6xl mb-4 bg-gradient-to-r from-foreground via-primary to-foreground bg-clip-text text-transparent"
         >
-          Civaram VijayKumar Deeksha
+          C.V.Deeksha
         </motion.h1>
 
         <motion.p
@@ -48,7 +47,7 @@ export function Hero() {
           transition={{ delay: 0.6, duration: 0.6 }}
           className="text-xl md:text-2xl text-muted-foreground mb-4"
         >
-          AI Undergraduate | Aspiring Machine Learning Engineer
+          Software Engineering Student | Artificial Intelligence
         </motion.p>
 
         <motion.p
@@ -57,7 +56,7 @@ export function Hero() {
           transition={{ delay: 0.8, duration: 0.6 }}
           className="text-lg md:text-xl text-primary mb-8"
         >
-          Building intelligent solutions using AI, Machine Learning, and Data Analytics
+          Building real-world AI and cloud-based solutions
         </motion.p>
 
         <motion.div
@@ -79,7 +78,7 @@ export function Hero() {
             className="border-primary text-primary hover:bg-primary/10"
             asChild
           >
-            <a href={resumePDF} download="Civaram_VijayKumar_Deeksha_Resume.pdf">
+            <a href="/resume.pdf" download="C.V.Deeksha_Resume.pdf">
               <Download className="mr-2 h-5 w-5" />
               Download Resume
             </a>

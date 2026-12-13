@@ -24,9 +24,9 @@ export function About() {
               animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -20 }}
               transition={{ delay: 0.2, duration: 0.6 }}
             >
-              I am an Artificial Intelligence undergraduate with a strong interest in building intelligent,
-              data-driven solutions to real-world problems. My academic journey has equipped me with a solid
-              foundation in machine learning, data structures, and algorithmic thinking.
+              I am a motivated software engineering student pursuing a B.Tech in Artificial Intelligence at
+              Anurag University, Hyderabad. I work across programming, Python, HTML, CSS, Java, Data Structures,
+              and Algorithms, with a strong interest in building real-world AI and cloud-based solutions.
             </motion.p>
 
             <motion.p
@@ -34,43 +34,22 @@ export function About() {
               animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -20 }}
               transition={{ delay: 0.4, duration: 0.6 }}
             >
-              I enjoy working on projects that combine problem-solving with practical implementation, such as
-              developing predictive models, optimizing systems, and creating data visualization dashboards.
-              My experience includes working with Python, SQL, and tools like Power BI to analyze data and
-              extract meaningful insights.
+              My project experience includes thermal source intelligence, AI-assisted health screening,
+              waste classification, and a full-stack expense tracker. I enjoy translating technical concepts
+              into practical applications and actively seeking opportunities that involve product-based companies.
             </motion.p>
 
             <motion.p
               initial={{ opacity: 0, x: -20 }}
               animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -20 }}
               transition={{ delay: 0.6, duration: 0.6 }}
-            >
-              I am particularly interested in{" "}
-              <span className="text-primary">Machine Learning</span>,{" "}
-              <span className="text-primary">Natural Language Processing</span>, and{" "}
-              <span className="text-primary">Data Analytics</span>, and I continuously explore new
-              technologies to enhance my skills.
-            </motion.p>
-
-            <motion.p
-              initial={{ opacity: 0, x: -20 }}
-              animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -20 }}
-              transition={{ delay: 0.8, duration: 0.6 }}
-            >
-              I have completed multiple certifications from Google Cloud, Infosys, and Simplilearn,
-              strengthening my understanding of AI concepts and real-world applications.
-            </motion.p>
-
-            <motion.p
-              initial={{ opacity: 0, x: -20 }}
-              animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -20 }}
-              transition={{ delay: 1, duration: 0.6 }}
               className="text-foreground"
             >
-              Beyond technical skills, I value <span className="text-primary">teamwork</span>,{" "}
-              <span className="text-primary">adaptability</span>, and{" "}
-              <span className="text-primary">continuous learning</span>. My goal is to contribute to
-              impactful AI-driven solutions.
+              Beyond software development, I value <span className="text-primary">leadership</span>,{" "}
+              <span className="text-primary">communication</span>,{" "}
+              <span className="text-primary">event management</span>, and{" "}
+              <span className="text-primary">team coordination</span>. I have contributed to IEEE CIS,
+              IEEE WIE, AI DAO, ISTE, and NSS initiatives.
             </motion.p>
           </div>
         </motion.div>

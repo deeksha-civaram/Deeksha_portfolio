@@ -1,33 +1,38 @@
 import { motion } from "motion/react";
 import { useInView } from "motion/react";
 import { useRef } from "react";
-import { Lightbulb, Target, Users, TrendingUp, Zap } from "lucide-react";
+import { Crown, Megaphone, BadgeCheck, Cpu, Users } from "lucide-react";
 
-const reasons = [
+const leadership = [
   {
-    icon: Lightbulb,
-    title: "Strong AI & ML Foundation",
-    description: "Solid understanding of machine learning algorithms and artificial intelligence concepts",
+    icon: Crown,
+    title: "Chair, IEEE CIS",
+    description: "IEEE CIS (2025-26)",
   },
   {
-    icon: Target,
-    title: "Hands-on Project Experience",
-    description: "Real-world experience building AI systems and data-driven solutions",
+    icon: Megaphone,
+    title: "Marketing Head",
+    description: "Cothing Cuts (2025)",
   },
   {
-    icon: Zap,
-    title: "Problem-Solving Skills",
-    description: "Strong analytical thinking and ability to solve complex technical challenges",
+    icon: BadgeCheck,
+    title: "PR & Branding Lead",
+    description: "IEEE WIE",
   },
   {
-    icon: TrendingUp,
-    title: "Quick Learner",
-    description: "Adaptable and eager to learn new technologies and methodologies",
+    icon: Cpu,
+    title: "Technical Member",
+    description: "AI DAO",
   },
   {
     icon: Users,
-    title: "Team Collaboration",
-    description: "Excellent teamwork and leadership mindset for collaborative projects",
+    title: "Student Member",
+    description: "ISTE",
+  },
+  {
+    icon: Users,
+    title: "NSS Volunteer",
+    description: "National Service Scheme",
   },
 ];
 
@@ -44,11 +49,11 @@ export function WhyHireMe() {
           transition={{ duration: 0.6 }}
         >
           <h2 className="text-4xl md:text-5xl mb-12 text-center">
-            Why <span className="text-primary">Hire Me?</span>
+Leadership & <span className="text-primary">Positions of Responsibility</span>
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {reasons.map((reason, index) => {
+            {leadership.map((reason, index) => {
               const Icon = reason.icon;
               return (
                 <motion.div

@@ -6,28 +6,28 @@ import { Badge } from "./ui/badge";
 
 const projects = [
   {
-    title: "CommuteX",
-    description: "Developed a Smart Vehicle Route Planner web app with secure authentication, OTP login, user dashboard, and an interactive route planning interface enabling smooth navigation and real-time user interaction.",
-    techStack: ["React", "Node.js", "Authentication", "Maps API"],
-    icon: "🚗",
+    title: "Thermos – Thermal Source Intelligence Platform",
+    description: "An in-progress AI-based fire and thermal hotspot detection platform using satellite imagery. The project also progresses through SIH Internal Hackathon selection.",
+    techStack: ["AI", "Satellite Imagery", "Thermal Detection"],
+    icon: "Thermos",
   },
   {
-    title: "AI Route Optimization System",
-    description: "Developed a system to optimize delivery routes using graph algorithms.",
-    techStack: ["Python", "Dijkstra Algorithm"],
-    icon: "🚀",
+    title: "AarogyaBot – AI Health Screening Chatbot",
+    description: "A voice-based AI chatbot for rural patient screening that supports ASHA workers with offline accessibility.",
+    techStack: ["AI", "Voice Interface", "Health Screening", "Offline Accessibility"],
+    icon: "AarogyaBot",
   },
   {
-    title: "Domestic Waste Management Detector",
-    description: "Developed a household waste classification system to predict wet, dry, recyclable, or hazardous categories from waste attributes.",
-    techStack: ["Python", "Machine Learning"],
-    icon: "♻️",
+    title: "Waste Management Detector",
+    description: "A waste classification system that identifies wet, dry, recyclable, and hazardous waste to support improved waste management.",
+    techStack: ["Waste Classification", "Detector"],
+    icon: "Waste",
   },
   {
-    title: "SkillMatch (Ideation)",
-    description: "AI Opportunity Matching Platform - Designed a concept for an AI-powered system that matches learners with opportunities based on verified skills.",
-    techStack: ["AI/ML", "Skill Matching", "Opportunity Matching"],
-    icon: "🎯",
+    title: "Pennywise – Personal Expense Tracker",
+    description: "A full-stack expense tracking application for managing personal finances with React.js, Spring Boot, and MongoDB.",
+    techStack: ["React.js", "Spring Boot", "MongoDB"],
+    icon: "Pennywise",
   },
 ];
 

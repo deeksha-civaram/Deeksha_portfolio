@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
 import { useInView } from "motion/react";
 import { useRef } from "react";
-import { Mail, Linkedin, Github, Send } from "lucide-react";
+import { Mail, Linkedin, Github, Send, Phone, MapPin } from "lucide-react";
 import { Button } from "./ui/button";
 
 export function Contact() {
@@ -23,7 +23,7 @@ export function Contact() {
             I'm always open to discussing new opportunities and collaborations
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 mb-12">
             <motion.a
               href="mailto:civaramdeeksha@gmail.com"
               initial={{ opacity: 0, y: 30 }}
@@ -55,6 +55,34 @@ export function Contact() {
               <h3 className="mb-2 group-hover:text-primary transition-colors">LinkedIn</h3>
               <p className="text-sm text-muted-foreground">Connect with me</p>
             </motion.a>
+
+            <motion.a
+              href="tel:+918790152621"
+              initial={{ opacity: 0, y: 30 }}
+              animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
+              transition={{ delay: 0.35, duration: 0.6 }}
+              whileHover={{ y: -5 }}
+              className="bg-card border border-border rounded-lg p-6 hover:border-primary transition-all hover:shadow-lg hover:shadow-primary/10 flex flex-col items-center text-center group"
+            >
+              <div className="p-4 rounded-lg bg-primary/10 mb-4 group-hover:bg-primary/20 transition-colors">
+                <Phone className="h-8 w-8 text-primary" />
+              </div>
+              <h3 className="mb-2 group-hover:text-primary transition-colors">Phone</h3>
+              <p className="text-sm text-muted-foreground">8790152621</p>
+            </motion.a>
+
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
+              transition={{ delay: 0.45, duration: 0.6 }}
+              className="bg-card border border-border rounded-lg p-6 border-border flex flex-col items-center text-center"
+            >
+              <div className="p-4 rounded-lg bg-primary/10 mb-4">
+                <MapPin className="h-8 w-8 text-primary" />
+              </div>
+              <h3 className="mb-2">Location</h3>
+              <p className="text-sm text-muted-foreground">Hyderabad, India</p>
+            </motion.div>
 
             <motion.a
               href="https://github.com/deeksha-civaram"

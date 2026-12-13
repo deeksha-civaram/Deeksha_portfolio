@@ -25,11 +25,6 @@ const certifications = [
     category: "AI",
   },
   {
-    title: "Build Real World AI Applications with Gemini and Imagen",
-    issuer: "Google Cloud",
-    category: "AI",
-  },
-  {
     title: "Problem Solving (Basic)",
     issuer: "HackerRank",
     category: "Programming",

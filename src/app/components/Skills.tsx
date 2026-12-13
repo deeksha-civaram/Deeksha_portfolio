@@ -5,24 +5,24 @@ import { Code2, Brain, Wrench, Globe } from "lucide-react";
 
 const skillCategories = [
   {
-    title: "Programming",
+    title: "Programming Languages",
     icon: Code2,
-    skills: ["Python", "Java", "SQL"],
+    skills: ["Java", "Python", "C", "JavaScript"],
   },
   {
-    title: "AI/ML",
-    icon: Brain,
-    skills: ["Machine Learning", "Natural Language Processing (NLP)"],
-  },
-  {
-    title: "Tools",
-    icon: Wrench,
-    skills: ["Power BI", "Microsoft Excel"],
-  },
-  {
-    title: "Web Development",
+    title: "Frontend Development",
     icon: Globe,
-    skills: ["HTML", "CSS", "JavaScript"],
+    skills: ["HTML", "CSS", "React.js", "Tailwind CSS"],
+  },
+  {
+    title: "Backend Development",
+    icon: Brain,
+    skills: ["Node.js", "Express.js", "Spring Boot"],
+  },
+  {
+    title: "Databases & Tools",
+    icon: Wrench,
+    skills: ["MongoDB", "MySQL", "Git", "GitHub", "VS Code", "Data Structures and Algorithms", "Object-Oriented Programming (OOP)", "OOPR"],
   },
 ];
 
